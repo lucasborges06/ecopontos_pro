@@ -1,0 +1,82 @@
+/* EcoPontos — professional stylesheet */
+:root{
+  --bg:#f6f8f5;
+  --card:#ffffff;
+  --muted:#6b756d;
+  --text:#0b2a1a;
+  --brand:#2fa76b;
+  --brand-2:#228b57;
+  --accent:#eaf6ee;
+  --shadow:0 8px 30px rgba(20,40,20,0.06);
+  --radius:12px;
+}
+*{box-sizing:border-box}
+html,body{height:100%;margin:0;font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,Arial}
+body{background:linear-gradient(180deg,#f3f6f2, #eef3ec);color:var(--text);-webkit-font-smoothing:antialiased}
+.container{max-width:1100px;margin:0 auto;padding:20px}
+
+/* header */
+.header{background:transparent;padding:14px 0;position:sticky;top:0;z-index:60}
+.header-inner{display:flex;align-items:center;gap:20px}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none;color:var(--text);font-weight:700}
+.logo-img{width:46px;height:46px}
+.logo-img-small{width:36px}
+.nav{margin-left:auto;display:flex;gap:10px;align-items:center}
+.nav-link{color:var(--text);text-decoration:none;padding:8px 10px;border-radius:10px}
+.nav-link.active{background:var(--accent)}
+.btn{padding:10px 14px;border-radius:10px;border:1px solid transparent;background:transparent;cursor:pointer}
+.btn-primary{background:var(--brand);color:white;border-color:var(--brand);font-weight:700}
+.btn-outline{border:1px solid #dbe7dc;background:white;border-radius:10px;padding:8px 12px}
+.btn-ghost{background:transparent;border:1px dashed #e0e6e0}
+
+/* layout */
+.hero{display:grid;grid-template-columns:1fr 420px;gap:20px;align-items:start;padding:30px 0}
+.lead{color:var(--muted);font-size:15px}
+.cta-row{display:flex;gap:10px;margin-top:12px}
+.stats-row{display:flex;gap:16px;margin-top:16px}
+.stat strong{display:block;font-size:20px}
+.card{background:var(--card);border-radius:var(--radius);padding:18px;border:1px solid #eef4ec;box-shadow:var(--shadow)}
+
+.features{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:18px}
+.feature{text-align:center;padding:18px}
+
+.highlight{display:flex;gap:14px;align-items:center}
+.benefits{list-style:none;padding:0;margin:0}
+.benefits li{margin:8px 0;display:flex;gap:8px;align-items:center;color:var(--muted)}
+
+/* footer */
+.footer{margin-top:30px;padding:22px 0;background:transparent;border-top:1px solid #e6eee6}
+.footer-grid{display:grid;grid-template-columns:1fr 1fr 1fr;gap:12px;align-items:start}
+.socials a{margin-right:8px;color:var(--muted);text-decoration:none}
+
+/* forms and inputs */
+input,select,textarea{width:100%;padding:10px;border-radius:10px;border:1px solid #e6efe6;background:transparent;color:var(--text)}
+input:focus,select:focus,textarea:focus{outline:2px solid rgba(47,167,107,0.12);border-color:var(--brand)}
+.grid-2{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+@media (max-width:900px){.grid-2{grid-template-columns:1fr}.hero{grid-template-columns:1fr} .features{grid-template-columns:1fr} .nav{display:none}}
+
+/* extra */
+.cards-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+@media (max-width:900px){.cards-grid{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:640px){.cards-grid{grid-template-columns:1fr}}
+
+.checklist{list-style:disc;padding-left:20px}
+.small{font-size:13px}
+.muted{color:var(--muted)}
+.illustration{width:140px;margin-left:18px}
+.team{display:flex;gap:12px}
+.team-member{display:flex;gap:10px;align-items:center;padding:8px}
+.icon-btn{background:transparent;border:1px solid transparent;padding:8px;border-radius:8px;cursor:pointer}
+.link{color:var(--brand);text-decoration:none;font-weight:600}
+.map-controls{display:flex;gap:12px;flex-wrap:wrap;align-items:end;padding:12px}
+.map-controls label{min-width:160px}
+
+/* point card */
+.point-card{padding:12px;border-radius:10px;border:1px solid #eef4ec;background:#fbfffb}
+.badge{display:inline-block;padding:6px 8px;border-radius:999px;border:1px solid #e6efe6;margin-right:6px;font-size:12px}
+
+/* dark mode (toggle via .dark on body) */
+body.dark{background:#0b1410;color:#dfeee3}
+body.dark .card{background:#0f1a12;border:1px solid rgba(255,255,255,0.04)}
+body.dark .nav-link{color:#dfeee3}
+body.dark .btn-outline{background:transparent;border-color:rgba(255,255,255,0.06)}

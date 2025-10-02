@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="pt-br">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>EcoPontos — Mapa de coleta</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"/>
+<style>#map{height:560px;border-radius:14px}</style>
+</head>
+<body>
+<header class="header">
+  <div class="container header-inner">
+    <a href="index.html" class="brand"><img src="img/logo.svg" alt="EcoPontos" class="logo-img"/> EcoPontos</a>
+    <nav class="nav">
+      <a href="index.html" class="nav-link">Início</a>
+      <a href="pontos.html" class="nav-link active">Mapa</a>
+      <a href="blog.html" class="nav-link">Blog</a>
+      <a href="calculadora.html" class="nav-link">Calculadora</a>
+      <a href="sobre.html" class="nav-link">Sobre</a>
+      <a href="cadastro.html" class="btn btn-outline">Cadastrar</a>
+    </nav>
+  </div>
+</header>
+
+<main class="container" style="padding-bottom:40px">
+  <h1>Mapa de EcoPontos</h1>
+  <p class="muted">Localize pontos de coleta próximos a você.</p>
+
+  <div class="map-controls card">
+    <label>Material
+      <select id="material-filter">
+        <option value="all">Todos</option>
+        <option>Plástico</option><option>Papel</option><option>Vidro</option><option>Metal</option>
+        <option>Orgânico</option><option>Eletrônicos</option><option>Óleo</option>
+      </select>
+    </label>
+    <label>Buscar cidade
+      <input id="search-city" placeholder="Ex.: Belo Horizonte">
+    </label>
+    <label>Raio (km)
+      <input id="radius" type="number" min="1" max="200" placeholder="Ex.: 10">
+    </label>
+    <button id="btn-geolocate" class="btn">Minha localização</button>
+    <button id="btn-reset" class="btn btn-ghost">Resetar filtros</button>
+  </div>
+
+  <div id="map" class="card"></div>
+
+  <h2 style="margin-top:18px">Lista de pontos</h2>
+  <div id="points-list" class="cards-grid"></div>
+</main>
+
+<footer class="footer">
+  <div class="container">
+    <div style="text-align:center" class="muted">© {datetime.date.today().year} EcoPontos</div>
+  </div>
+</footer>
+
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script src="js/mapa.js"></script>
+<script src="js/script.js"></script>
+</body>
+</html>

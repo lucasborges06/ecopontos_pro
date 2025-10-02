@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="pt-br">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>EcoPontos — Encontre locais de coleta | Profissional</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="header">
+  <div class="container header-inner">
+    <a href="index.html" class="brand"><img src="img/logo.svg" alt="EcoPontos" class="logo-img"/> EcoPontos</a>
+    <nav class="nav">
+      <a href="index.html" class="nav-link">Início</a>
+      <a href="pontos.html" class="nav-link">Mapa</a>
+      <a href="blog.html" class="nav-link">Blog</a>
+      <a href="calculadora.html" class="nav-link">Calculadora</a>
+      <a href="sobre.html" class="nav-link">Sobre</a>
+      <a href="cadastro.html" class="btn btn-outline">Cadastrar</a>
+      <button id="theme-toggle" class="icon-btn" aria-label="Alternar tema"><i class="fa-regular fa-moon"></i></button>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="hero container">
+    <div class="hero-left">
+      <h1>Transformando resíduos em oportunidades</h1>
+      <p class="lead">Encontre pontos de coleta, aprenda a separar corretamente e calcule sua pegada de carbono — tudo em um só lugar.</p>
+      <div class="cta-row">
+        <a class="btn btn-primary" href="pontos.html">Abrir mapa</a>
+        <a class="btn btn-ghost" href="calculadora.html">Calcule sua pegada</a>
+      </div>
+      <div class="stats-row">
+        <div class="stat"><strong id="stat-points">0</strong><small>Pontos</small></div>
+        <div class="stat"><strong id="stat-cities">0</strong><small>Cidades</small></div>
+        <div class="stat"><strong id="stat-users">—</strong><small>Usuários</small></div>
+      </div>
+      <div class="newsletter card">
+        <h4>Receba novidades</h4>
+        <p>Assine nossa newsletter com dicas e campanhas locais.</p>
+        <form id="newsletter-form">
+          <input type="email" name="email" placeholder="Seu e-mail" required>
+          <button class="btn" type="submit">Assinar</button>
+        </form>
+        <div id="newsletter-msg" class="muted small"></div>
+      </div>
+    </div>
+    <div class="hero-right card">
+      <h3>Por que reciclar?</h3>
+      <p>A reciclagem evita extração de matéria-prima, reduz emissões e gera renda local — participe!</p>
+      <ul class="benefits">
+        <li><i class="fa-solid fa-leaf"></i> Proteção ambiental</li>
+        <li><i class="fa-solid fa-people-line"></i> Impacto social</li>
+        <li><i class="fa-solid fa-chart-line"></i> Economia circular</li>
+      </ul>
+      <div class="quick-links">
+        <a href="dicas.html" class="link">Como separar resíduos</a>
+        <a href="pontos.html" class="link">Ver pontos próximos</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="container features">
+    <article class="feature card">
+      <i class="fa-solid fa-map-location-dot fa-2x"></i>
+      <h4>Mapa detalhado</h4>
+      <p>Filtros por material, raio e cidade — rotas e compartilhamento fácil.</p>
+    </article>
+    <article class="feature card">
+      <i class="fa-solid fa-newspaper fa-2x"></i>
+      <h4>Conteúdo relevante</h4>
+      <p>Blog com notícias e guias práticos sobre sustentabilidade.</p>
+    </article>
+    <article class="feature card">
+      <i class="fa-solid fa-calculator fa-2x"></i>
+      <h4>Calculadora de carbono</h4>
+      <p>Estime suas emissões e receba sugestões de redução.</p>
+    </article>
+  </section>
+
+  <section class="container highlight card">
+    <div>
+      <h3>Como funciona</h3>
+      <ol>
+        <li>Busque pontos no mapa ou por cidade.</li>
+        <li>Verifique materiais aceitos e horários.</li>
+        <li>Cadastre novos pontos e ajude sua comunidade.</li>
+      </ol>
+    </div>
+    <img src="img/recycle-illustration.svg" alt="Ilustração reciclagem" class="illustration">
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="container footer-grid">
+    <div class="col">
+      <img src="img/logo.svg" class="logo-img-small" alt="EcoPontos">
+      <p class="muted">Projeto comunitário — dados abertos e colaborativos.</p>
+      <div class="socials">
+        <a href="#" aria-label="facebook"><i class="fa-brands fa-facebook"></i></a>
+        <a href="#" aria-label="instagram"><i class="fa-brands fa-instagram"></i></a>
+        <a href="#" aria-label="whatsapp"><i class="fa-brands fa-whatsapp"></i></a>
+      </div>
+    </div>
+    <div class="col">
+      <h4>Explorar</h4>
+      <a href="pontos.html">Mapa</a>
+      <a href="blog.html">Blog</a>
+      <a href="calculadora.html">Calculadora</a>
+    </div>
+    <div class="col">
+      <h4>Contato</h4>
+      <p class="muted">contato@ecopontos.org</p>
+      <p class="muted">+55 31 9xxxx-xxxx</p>
+    </div>
+  </div>
+  <div class="copy">© 2025 EcoPontos — Todos os direitos reservados</div>
+</footer>
+
+<script src="js/script.js"></script>
+</body>
+</html>
